@@ -1,0 +1,16 @@
+# Build & runtime outputs
+bin/
+*.class
+*.log
+__pycache__/
+
+# Local packaging & document generation scripts
+*.py
+*.html
+*.zip
+*Oral_Defense*
+
+# IDE files
+.idea/
+.vscode/
+*.iml
